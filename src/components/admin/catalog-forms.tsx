@@ -66,7 +66,7 @@ export function ServiceForm({
           <input id="imageUrl" name="imageUrl" defaultValue={service?.image_url ?? ""} className={inputClass} />
         </Field>
         <Field label="Service area" htmlFor="serviceArea">
-          <input id="serviceArea" name="serviceArea" defaultValue={service?.service_area ?? ""} placeholder="e.g. Greater Accra" className={inputClass} />
+          <input id="serviceArea" name="serviceArea" defaultValue={service?.service_area ?? ""} placeholder="e.g. Takoradi central" className={inputClass} />
         </Field>
       </div>
       <fieldset className="rounded-lg border border-navy-100 p-3">
