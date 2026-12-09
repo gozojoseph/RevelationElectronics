@@ -1,0 +1,26 @@
+{
+  "name": "Revelation Electricals",
+  "short_name": "Revelation",
+  "description": "Book electrical services and shop quality electrical appliances. Pay with Mobile Money or card.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#0F2244",
+  "theme_color": "#0F2244",
+  "lang": "en-GH",
+  "dir": "ltr",
+  "categories": ["shopping", "business", "utilities"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Book a service", "url": "/services", "description": "Browse electrical services" },
+    { "name": "Shop appliances", "url": "/shop", "description": "Browse the appliance shop" },
+    { "name": "My bookings", "url": "/account/bookings", "description": "Track your bookings" }
+  ]
+}
