@@ -7,6 +7,7 @@ import { Icon } from "@/components/icons";
 import { ServiceCard, type ServiceCardData } from "@/components/service-card";
 import { ProductCard, type ProductCardData } from "@/components/product-card";
 import { Reveal } from "@/components/reveal";
+import { HeroLamp } from "@/components/hero-lamp";
 
 export const dynamic = "force-dynamic";
 
@@ -83,7 +84,7 @@ export default async function HomePage() {
         </div>
       ) : null}
 
-      <section className="relative overflow-hidden bg-navy-950 text-white">
+      <section data-light="off" className="relative overflow-hidden bg-navy-950 text-white">
         <div className="absolute inset-0" aria-hidden="true">
           <Image
             src="/images/hero-technician.jpg"
@@ -91,11 +92,12 @@ export default async function HomePage() {
             fill
             priority
             sizes="100vw"
-            className="object-cover object-[50%_12%] opacity-60"
+            className="hero-photo object-cover object-[50%_12%]"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-navy-950/95 via-navy-950/90 to-navy-950/60 sm:from-navy-950 sm:via-navy-950/80 sm:to-navy-950/20" />
-          <div className="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent" />
+          <div className="hero-veil absolute inset-0 bg-gradient-to-r from-navy-950/95 via-navy-950/90 to-navy-950/60 sm:from-navy-950 sm:via-navy-950/80 sm:to-navy-950/20" />
+          <div className="hero-veil hero-veil-bottom absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent" />
         </div>
+        <HeroLamp />
         <Reveal className="relative mx-auto max-w-6xl px-4 py-16 sm:py-24">
           <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3 py-1 text-xs font-semibold tracking-wide">
             <span className="h-1.5 w-1.5 rounded-full bg-gold-400" />

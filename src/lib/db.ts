@@ -501,7 +501,7 @@ const DEFAULT_SETTINGS: Record<string, string> = {
   contact_email: "workwithpassion7@gmail.com",
   contact_phone: "+233 244 929 515",
   whatsapp_number: "233244929515",
-  address: "Takoradi / Lungni",
+  address: "Accra / Takoradi",
   motto: "Work with passion",
   operating_hours: "Monday to Saturday, 8:00am to 5:00pm",
   map_embed_url: "",
@@ -513,7 +513,7 @@ const DEFAULT_SETTINGS: Record<string, string> = {
     "To be the electrical partner Ghanaian households and businesses trust first, for work that is done right the first time.",
   about_values: "Safety first|Honest pricing|Skilled workmanship|Punctual service|Customer respect",
   about_intro:
-    "Revelation Electricals is an electrical services and appliance business in Takoradi. We install, maintain and repair electrical systems for homes, businesses and industry, and we supply quality electrical appliances and accessories. Our motto is: Work with passion.",
+    "Revelation Electricals is an electrical services and appliance business in Accra and Takoradi. We install, maintain and repair electrical systems for homes, businesses and industry, and we supply quality electrical appliances and accessories. Our motto is: Work with passion.",
   currency: "GHS",
   appointment_note: "Bookings are confirmed by our team after we check the schedule.",
   delivery_note: "Delivery fees depend on your area. You will see the exact fee at checkout.",
@@ -931,7 +931,7 @@ function seed(db: DB) {
     if (clCount === 0) {
       db.prepare("INSERT INTO collection_locations (name, address, active) VALUES (?, ?, 1)").run(
         "Revelation Electricals shop",
-        "Takoradi / Lungni"
+        "Accra / Takoradi"
       );
     }
 

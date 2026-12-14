@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getDb } from "@/lib/db";
-import { priceLabel } from "@/lib/money";
 import { getCurrentUser } from "@/lib/auth";
 import { Stars, buttonStyles } from "@/components/ui";
 import { Icon } from "@/components/icons";
@@ -90,13 +89,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             <h1 className="mt-4 text-2xl font-bold sm:text-3xl">{service.name}</h1>
             <p className="mt-3 text-[15px] leading-relaxed text-navy-600">{service.summary}</p>
 
-            <dl className="mt-6 grid grid-cols-2 gap-4 border-y border-navy-100 py-4 sm:grid-cols-3">
-              <div>
-                <dt className="text-xs font-semibold tracking-wide text-navy-500 uppercase">Price</dt>
-                <dd className="mt-1 text-base font-bold text-navy-950">
-                  {priceLabel(service.price_pesewas, service.pricing_type)}
-                </dd>
-              </div>
+            <dl className="mt-6 grid grid-cols-2 gap-4 border-y border-navy-100 py-4">
               <div>
                 <dt className="text-xs font-semibold tracking-wide text-navy-500 uppercase">Duration</dt>
                 <dd className="mt-1 text-base font-bold text-navy-950">
@@ -161,10 +154,9 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
 
         <aside className="lg:sticky lg:top-24 lg:self-start">
           <div className="rounded-2xl border border-navy-100 bg-white p-6 shadow-sm">
-            <p className="text-sm text-navy-500">Starting price</p>
-            <p className="mt-1 text-2xl font-bold text-navy-950">{priceLabel(service.price_pesewas, service.pricing_type)}</p>
-            <p className="mt-1 text-xs text-navy-500">Final price is confirmed before work starts.</p>
-            <Link href={`/book/${service.slug}`} className={`${buttonStyles.electric} mt-5 w-full`}>
+            <h2 className="text-lg font-bold text-navy-950">Ready to book?</h2>
+            <p className="mt-1 text-sm text-navy-600">Choose a date and time. We confirm the price with you before the work starts.</p>
+            <Link href={`/book/${service.slug}`} className={`${buttonStyles.electric} mt-4 w-full`}>
               Book this service
             </Link>
             {!user ? (
