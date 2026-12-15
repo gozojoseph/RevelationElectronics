@@ -1,14 +1,11 @@
-import { XmasHat } from "./xmas-cup";
-
 export function LogoMark({ className = "h-10 w-10" }: { className?: string }) {
   return (
-    <span className={`relative inline-flex shrink-0 ${className}`}>
+    <span className={`inline-flex shrink-0 ${className}`}>
       <svg viewBox="0 0 48 48" className="h-full w-full" role="img" aria-label="Revelation Electricals mark">
         <rect width="48" height="48" rx="12" fill="#0F2244" />
         <path d="M28 7.5 14.5 27.5h7.2L20 40.5 33.5 20h-7.4L28 7.5Z" fill="#F2B705" />
         <circle cx="36.5" cy="11.5" r="3.2" fill="#3B8FFB" />
       </svg>
-      <XmasHat />
     </span>
   );
 }
